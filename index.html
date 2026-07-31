@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolsa Schutz Tote | Monitor de Ofertas & Alertas no WhatsApp</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="public/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <div class="brand-text">
+          <h1>Radar de Ofertas Schutz <span class="badge-github"><i class="fa-brands fa-github"></i> GitHub Pages</span></h1>
+          <span class="subtitle">Monitoramento Inteligente em Lojas 100% Confiáveis & Alertas via WhatsApp</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="btnCheckNow" class="btn btn-primary">
+          <i class="fa-solid fa-arrows-rotate"></i>
+          <span>Atualizar Preços</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Grid -->
+    <main class="dashboard-grid">
+
+      <!-- Left Column: Product Details & WhatsApp Setup -->
+      <section class="card product-card">
+        <div class="card-header">
+          <h2><i class="fa-solid fa-bag-shopping"></i> Produto Monitorado</h2>
+          <span class="badge badge-purple"><i class="fa-solid fa-circle-check"></i> Monitor Ativo</span>
+        </div>
+
+        <div class="product-details">
+          <div class="product-image-preview">
+            <img src="https://meiasola.vtexassets.com/arquivos/ids/27305895/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro-1.jpg?v=639203200476130000" alt="Bolsa Schutz Tote Couro Preta">
+          </div>
+          <div class="product-info">
+            <h3>Bolsa Schutz Tote Couro Preta Grande</h3>
+            <div class="info-row">
+              <span class="label">Modelo:</span>
+              <span class="val highlight">S5001833960001</span>
+            </div>
+            <div class="info-row">
+              <span class="label">Preço de Referência:</span>
+              <span class="val price-base">R$ 1.590,00</span>
+            </div>
+            <div class="info-row">
+              <span class="label">Notificar Quando:</span>
+              <span class="val alert-trigger">&lt; R$ 1.590,00 (Desconto)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- WhatsApp Configuration Card -->
+        <div class="whatsapp-box">
+          <div class="whatsapp-header">
+            <div class="wa-title">
+              <i class="fa-brands fa-whatsapp wa-icon"></i>
+              <h3>Alertas no WhatsApp</h3>
+            </div>
+            <span class="status-badge badge-success"><i class="fa-solid fa-check"></i> CONFIGURADO</span>
+          </div>
+
+          <div class="wa-connected">
+            <div class="wa-info-row">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <span><strong>Receber Alertas em:</strong> <span id="waRecipient" class="highlight">+55 35 9773-8976</span></span>
+            </div>
+            <div class="wa-info-row">
+              <i class="fa-solid fa-shield-heart"></i>
+              <span><strong>Filtro de Segurança:</strong> Apenas Lojas Oficiais & Verificadas</span>
+            </div>
+
+            <div class="wa-test-action">
+              <button id="btnTestWA" class="btn btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Testar Notificação no WhatsApp
+              </button>
+              <div id="testFeedback" class="feedback-msg hidden"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Trusted Stores Price Grid -->
+      <section class="card stores-card">
+        <div class="card-header">
+          <h2><i class="fa-solid fa-store"></i> Preços nas Lojas Confiáveis</h2>
+          <span class="last-updated" id="lastUpdatedText">Última checagem: --</span>
+        </div>
+
+        <div class="stores-grid" id="storesList">
+          <div class="loading-spinner">
+            <i class="fa-solid fa-spinner fa-spin"></i> Carregando valores das lojas confiáveis...
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Section: Promotion Alerts Log -->
+    <section class="card history-card">
+      <div class="card-header">
+        <h2><i class="fa-solid fa-bolt"></i> Histórico de Ofertas Detectadas</h2>
+      </div>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Data/Hora</th>
+              <th>Loja Verificada</th>
+              <th>Selo de Confiança</th>
+              <th>De</th>
+              <th>Por</th>
+              <th>Desconto</th>
+              <th>Ir para a Loja</th>
+            </tr>
+          </thead>
+          <tbody id="alertsTableBody">
+            <tr>
+              <td colspan="7" class="empty-state">Nenhuma promoção abaixo de R$ 1.590,00 detectada no momento. Assim que alguma das lojas confiáveis baixar o valor, o alerta aparecerá aqui e no seu WhatsApp!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="public/app.js"></script>
+</body>
+</html>

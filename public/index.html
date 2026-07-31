@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Compras & Monitor de Promoções Schutz | Alerta WhatsApp</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <div class="brand-text">
+          <h1>API Compras & Alertas</h1>
+          <span class="subtitle">Monitoramento Inteligente de Preços no WhatsApp</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="btnCheckNow" class="btn btn-primary">
+          <i class="fa-solid fa-arrows-rotate"></i>
+          <span>Verificar Agora</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Grid -->
+    <main class="dashboard-grid">
+
+      <!-- Left Column: Product Info & WhatsApp Status -->
+      <section class="card product-card">
+        <div class="card-header">
+          <h2><i class="fa-solid fa-tag"></i> Produto Monitorado</h2>
+          <span class="badge badge-purple">Ativo</span>
+        </div>
+
+        <div class="product-details">
+          <div class="product-image-preview">
+            <img src="https://meiasola.vtexassets.com/arquivos/ids/27305895/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro-1.jpg?v=639203200476130000" alt="Bolsa Schutz Tote" id="prodImg">
+          </div>
+          <div class="product-info">
+            <h3 id="prodTitle">Bolsa Schutz Tote Couro Preta Grande</h3>
+            <div class="info-row">
+              <span class="label">Modelo:</span>
+              <span class="val highlight" id="prodModel">S5001833960001</span>
+            </div>
+            <div class="info-row">
+              <span class="label">Preço Base:</span>
+              <span class="val price-base">R$ 1.590,00</span>
+            </div>
+            <div class="info-row">
+              <span class="label">Gatilho de Alerta:</span>
+              <span class="val alert-trigger">&lt; R$ 1.590,00 (Promoção)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- WhatsApp Integration Box -->
+        <div class="whatsapp-box">
+          <div class="whatsapp-header">
+            <div class="wa-title">
+              <i class="fa-brands fa-whatsapp wa-icon"></i>
+              <h3>Conexão WhatsApp</h3>
+            </div>
+            <span id="waStatusBadge" class="status-badge badge-warning">Carregando...</span>
+          </div>
+
+          <!-- QR Code Container -->
+          <div id="qrCodeContainer" class="qr-container hidden">
+            <p class="qr-instruction">Escaneie o QR Code abaixo no seu WhatsApp para conectar o número <strong>+55 35 99953-5293</strong>:</p>
+            <div class="qr-img-wrapper">
+              <img id="qrImage" src="" alt="QR Code WhatsApp">
+            </div>
+            <span class="qr-hint"><i class="fa-solid fa-sync fa-spin"></i> Aguardando leitura do QR Code...</span>
+          </div>
+
+          <!-- Connected Info -->
+          <div id="waConnectedBox" class="wa-connected hidden">
+            <div class="wa-info-row">
+              <i class="fa-solid fa-phone"></i>
+              <span><strong>Emissor:</strong> <span id="waSender">+55 35 99953-5293</span></span>
+            </div>
+            <div class="wa-info-row">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span><strong>Destino de Alerta:</strong> <span id="waRecipient">+55 35 9773-8976</span></span>
+            </div>
+
+            <div class="wa-test-action">
+              <button id="btnTestWA" class="btn btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Enviar Mensagem de Teste
+              </button>
+              <div id="testFeedback" class="feedback-msg hidden"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Stores Live Price Comparison -->
+      <section class="card stores-card">
+        <div class="card-header">
+          <h2><i class="fa-solid fa-store"></i> Comparador por Lojas</h2>
+          <span class="last-updated" id="lastUpdatedText">Última atualização: --</span>
+        </div>
+
+        <div class="stores-grid" id="storesList">
+          <!-- Store Cards will be injected dynamically -->
+          <div class="loading-spinner">
+            <i class="fa-solid fa-spinner fa-spin"></i> Buscando ofertas nas lojas...
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Section: Alert History & Logs -->
+    <section class="card history-card">
+      <div class="card-header">
+        <h2><i class="fa-solid fa-bell"></i> Histórico de Alertas Disparados via WhatsApp</h2>
+      </div>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Data/Hora</th>
+              <th>Loja</th>
+              <th>Preço De</th>
+              <th>Preço Promoção</th>
+              <th>Desconto</th>
+              <th>Status WhatsApp</th>
+              <th>Link Direto</th>
+            </tr>
+          </thead>
+          <tbody id="alertsTableBody">
+            <tr>
+              <td colspan="7" class="empty-state">Nenhum alerta disparado ainda. As promoções aparecerão aqui assim que detectadas.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

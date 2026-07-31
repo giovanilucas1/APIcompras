@@ -1,0 +1,7 @@
+node_modules/
+.env
+.ds_store
+*.log
+apicompras-session/
+.wwebjs_auth/
+.wwebjs_cache/

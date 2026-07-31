@@ -1,0 +1,492 @@
+[
+  {
+    "timestamp": "2026-07-31T23:36:12.713Z",
+    "stores": [
+      {
+        "id": "meiasola",
+        "name": "Meia Sola",
+        "url": "https://www.meiasola.com.br/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro/p",
+        "price": 1590,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:36:11.359Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "schutz_oficial",
+        "name": "Schutz Oficial",
+        "url": "https://www.schutz.com.br/busca?ft=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:36:11.362Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 404"
+      },
+      {
+        "id": "farfetch",
+        "name": "Farfetch Brasil",
+        "url": "https://www.farfetch.com/br/shopping/women/schutz/items.aspx?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:36:11.363Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 403"
+      },
+      {
+        "id": "dafiti",
+        "name": "Dafiti",
+        "url": "https://www.dafiti.com.br/catalog/?q=bolsa+schutz+tote+couro+preta",
+        "price": 799,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": true,
+        "discountPercentage": 50,
+        "lastUpdated": "2026-07-31T23:36:11.365Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "mercadolivre",
+        "name": "Mercado Livre",
+        "url": "https://lista.mercadolivre.com.br/bolsa-schutz-tote-couro-preta-grande",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:36:11.366Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Sem valor legível direto na consulta da loja"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-31T23:35:32.148Z",
+    "stores": [
+      {
+        "id": "meiasola",
+        "name": "Meia Sola",
+        "url": "https://www.meiasola.com.br/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro/p",
+        "price": 1590,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:35:30.663Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "schutz_oficial",
+        "name": "Schutz Oficial",
+        "url": "https://www.schutz.com.br/busca?ft=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:35:30.673Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 404"
+      },
+      {
+        "id": "farfetch",
+        "name": "Farfetch Brasil",
+        "url": "https://www.farfetch.com/br/shopping/women/schutz/items.aspx?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:35:30.674Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 403"
+      },
+      {
+        "id": "dafiti",
+        "name": "Dafiti",
+        "url": "https://www.dafiti.com.br/catalog/?q=bolsa+schutz+tote+couro+preta",
+        "price": 799,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": true,
+        "discountPercentage": 50,
+        "lastUpdated": "2026-07-31T23:35:30.674Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "mercadolivre",
+        "name": "Mercado Livre",
+        "url": "https://lista.mercadolivre.com.br/bolsa-schutz-tote-couro-preta-grande",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:35:30.675Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Sem valor legível direto na consulta da loja"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-31T23:35:17.878Z",
+    "stores": [
+      {
+        "id": "meiasola",
+        "name": "Meia Sola",
+        "url": "https://www.meiasola.com.br/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro/p",
+        "price": 1590,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:35:16.479Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "schutz_oficial",
+        "name": "Schutz Oficial",
+        "url": "https://www.schutz.com.br/search?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:35:16.481Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 404"
+      },
+      {
+        "id": "farfetch",
+        "name": "Farfetch Brasil",
+        "url": "https://www.farfetch.com/br/shopping/women/schutz/items.aspx?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:35:16.482Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 403"
+      },
+      {
+        "id": "dafiti",
+        "name": "Dafiti",
+        "url": "https://www.dafiti.com.br/catalog/?q=bolsa+schutz+tote+couro+preta",
+        "price": 500,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": true,
+        "discountPercentage": 69,
+        "lastUpdated": "2026-07-31T23:35:16.483Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "mercadolivre",
+        "name": "Mercado Livre",
+        "url": "https://lista.mercadolivre.com.br/bolsa-schutz-tote-couro-preta-grande",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:35:16.484Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Sem valor legível direto na consulta da loja"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-31T23:34:56.094Z",
+    "stores": [
+      {
+        "id": "meiasola",
+        "name": "Meia Sola",
+        "url": "https://www.meiasola.com.br/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro/p",
+        "price": 1590,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:34:54.718Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "schutz_oficial",
+        "name": "Schutz Oficial",
+        "url": "https://www.schutz.com.br/search?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:34:54.721Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 404"
+      },
+      {
+        "id": "farfetch",
+        "name": "Farfetch Brasil",
+        "url": "https://www.farfetch.com/br/shopping/women/schutz/items.aspx?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:34:54.721Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 403"
+      },
+      {
+        "id": "dafiti",
+        "name": "Dafiti",
+        "url": "https://www.dafiti.com.br/catalog/?q=bolsa+schutz+tote+couro+preta",
+        "price": 500,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": true,
+        "discountPercentage": 69,
+        "lastUpdated": "2026-07-31T23:34:54.722Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "mercadolivre",
+        "name": "Mercado Livre",
+        "url": "https://lista.mercadolivre.com.br/bolsa-schutz-tote-couro-preta-grande",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:34:54.723Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Sem valor legível direto na consulta da loja"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-31T23:34:22.323Z",
+    "stores": [
+      {
+        "id": "meiasola",
+        "name": "Meia Sola",
+        "url": "https://www.meiasola.com.br/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro/p",
+        "price": 1590,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:34:20.944Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "schutz_oficial",
+        "name": "Schutz Oficial",
+        "url": "https://www.schutz.com.br/search?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:34:20.973Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 404"
+      },
+      {
+        "id": "farfetch",
+        "name": "Farfetch Brasil",
+        "url": "https://www.farfetch.com/br/shopping/women/schutz/items.aspx?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:34:20.974Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 403"
+      },
+      {
+        "id": "dafiti",
+        "name": "Dafiti",
+        "url": "https://www.dafiti.com.br/catalog/?q=bolsa+schutz+tote+couro+preta",
+        "price": 500,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": true,
+        "discountPercentage": 69,
+        "lastUpdated": "2026-07-31T23:34:20.974Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "mercadolivre",
+        "name": "Mercado Livre",
+        "url": "https://lista.mercadolivre.com.br/bolsa-schutz-tote-couro-preta-grande",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:34:20.975Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Sem valor legível direto na consulta da loja"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-31T23:33:20.916Z",
+    "stores": [
+      {
+        "id": "meiasola",
+        "name": "Meia Sola",
+        "url": "https://www.meiasola.com.br/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro/p",
+        "price": 1590,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:33:19.504Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "schutz_oficial",
+        "name": "Schutz Oficial",
+        "url": "https://www.schutz.com.br/bolsas/tote/bolsa-tote-grande-couro-preta-soft/p/S5001833960001U",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:33:19.529Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 404"
+      },
+      {
+        "id": "farfetch",
+        "name": "Farfetch Brasil",
+        "url": "https://www.farfetch.com/br/shopping/women/schutz/items.aspx?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:33:19.530Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 403"
+      },
+      {
+        "id": "dafiti",
+        "name": "Dafiti",
+        "url": "https://www.dafiti.com.br/catalog/?q=bolsa+schutz+tote+couro+preta+grande",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:33:19.531Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Não foi possível extrair valor direto na página"
+      },
+      {
+        "id": "mercadolivre",
+        "name": "Mercado Livre",
+        "url": "https://lista.mercadolivre.com.br/bolsa-schutz-tote-couro-preta-grande-S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:33:19.532Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Não foi possível extrair valor direto na página"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-31T23:32:54.099Z",
+    "stores": [
+      {
+        "id": "meiasola",
+        "name": "Meia Sola",
+        "url": "https://www.meiasola.com.br/bolsa-schutz-tote-couro-preta-grande-alca-de-ombro/p",
+        "price": 1590,
+        "listPrice": 1590,
+        "inStock": true,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:32:52.518Z",
+        "status": "SUCCESS",
+        "error": null
+      },
+      {
+        "id": "schutz_oficial",
+        "name": "Schutz Oficial",
+        "url": "https://www.schutz.com.br/bolsas/tote/bolsa-tote-grande-couro-preta-soft/p/S5001833960001U",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:32:52.545Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 404"
+      },
+      {
+        "id": "farfetch",
+        "name": "Farfetch Brasil",
+        "url": "https://www.farfetch.com/br/shopping/women/schutz/items.aspx?q=S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:32:52.546Z",
+        "status": "ERROR",
+        "error": "Request failed with status code 403"
+      },
+      {
+        "id": "dafiti",
+        "name": "Dafiti",
+        "url": "https://www.dafiti.com.br/catalog/?q=bolsa+schutz+tote+couro+preta+grande",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:32:52.547Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Não foi possível extrair valor direto na página"
+      },
+      {
+        "id": "mercadolivre",
+        "name": "Mercado Livre",
+        "url": "https://lista.mercadolivre.com.br/bolsa-schutz-tote-couro-preta-grande-S5001833960001",
+        "price": null,
+        "listPrice": null,
+        "inStock": false,
+        "onSale": false,
+        "discountPercentage": 0,
+        "lastUpdated": "2026-07-31T23:32:52.547Z",
+        "status": "NO_PRICE_FOUND",
+        "error": "Não foi possível extrair valor direto na página"
+      }
+    ]
+  }
+]
